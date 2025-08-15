@@ -1,0 +1,304 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>HomeHero – Stress‑free homework help for families</title>
+  <meta name="description" content="HomeHero pairs friendly AI guidance with parent-first tips and enrichment ideas so homework becomes calmer, faster, and more confident.">
+  <link rel="icon" href="assets/favicon.svg">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    /* Smooth scroll for in-page links */
+    html{scroll-behavior:smooth}
+  </style>
+</head>
+<body class="text-slate-900">
+  <!-- Nav -->
+  <header class="sticky top-0 z-40 bg-white/70 backdrop-blur border-b">
+    <div class="max-w-6xl mx-auto px-4 h-16 flex items-center justify-between">
+      <a href="#" class="flex items-center gap-3">
+        <img src="assets/homehero-logo.png" alt="HomeHero" class="h-9 w-9">
+        <span class="font-semibold">HomeHero</span>
+      </a>
+      <nav class="hidden md:flex items-center gap-6 text-sm text-slate-600">
+        <a href="#features" class="hover:text-slate-900">Features</a>
+        <a href="#how" class="hover:text-slate-900">How it works</a>
+        
+    <a href="reading.html" class="btn-tab">Reading</a>
+    <a href="writing.html" class="btn-tab">Writing</a>
+    <a href="glossary.html" class="btn-tab">Glossary</a>
+
+    <a href="maths.html" class="hover:text-slate-900">Maths Library</a>
+        <a href="#faq" class="hover:text-slate-900">FAQ</a>
+      </nav>
+      <a href="#waitlist" class="hidden md:inline-flex px-4 py-2 rounded-xl bg-indigo-600 text-white text-sm">Join the waitlist</a>
+    </div>
+  </header>
+
+  
+
+
+<!-- Hero -->
+<section class="relative overflow-hidden">
+  <!-- layered background -->
+  <div class="absolute inset-0 -z-10">
+    <div class="absolute -top-24 -left-24 w-[32rem] h-[32rem] rounded-full bg-indigo-100 blur-3xl opacity-50"></div>
+    <div class="absolute -bottom-24 -right-24 w-[36rem] h-[36rem] rounded-full bg-sky-100 blur-3xl opacity-60"></div>
+  </div>
+  <div class="max-w-6xl mx-auto px-4 py-14 md:py-24 grid md:grid-cols-2 gap-10 items-center">
+    <div class="order-2 md:order-1">
+      <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white border shadow-sm">
+        <span class="text-xs tracking-wide">Primary • Reception–Year 6</span>
+      </div>
+      <h1 class="text-5xl font-extrabold leading-tight mt-5 tracking-tight">Calm, clear homework help for primary families</h1>
+      <p class="text-slate-600 mt-4 text-lg">Step‑by‑step guidance kids understand, parent tips that match school methods, and ideas that make learning stick.</p>
+      <div class="mt-8 flex flex-col sm:flex-row gap-3">
+        <a href="#waitlist" class="px-6 py-3 rounded-2xl bg-indigo-600 text-white text-sm font-medium shadow-lg shadow-indigo-200">Get early access</a>
+        
+    <a href="reading.html" class="btn-tab">Reading</a>
+    <a href="writing.html" class="btn-tab">Writing</a>
+    <a href="glossary.html" class="btn-tab">Glossary</a>
+
+    <a href="maths.html" class="px-6 py-3 rounded-2xl border text-sm font-medium bg-white">Explore the Maths Library</a>
+      </div>
+      <ul class="mt-6 text-sm text-slate-600 space-y-1">
+        <li class="flex items-center gap-2"><span class="h-1.5 w-1.5 rounded-full bg-indigo-500"></span> Child‑friendly steps & visuals</li>
+        <li class="flex items-center gap-2"><span class="h-1.5 w-1.5 rounded-full bg-indigo-500"></span> Reasoning & arithmetic that build fluency</li>
+        <li class="flex items-center gap-2"><span class="h-1.5 w-1.5 rounded-full bg-indigo-500"></span> Parent mode with teacher‑aligned tips</li>
+      </ul>
+    </div>
+    <div class="order-1 md:order-2">
+      <div class="relative">
+        <!-- colored panel integrates Fig into page -->
+        <div class="rounded-[2rem] md:rounded-[2.5rem] bg-gradient-to-tr from-indigo-50 to-sky-50 border shadow-xl p-4 md:p-6">
+          <div class="relative">
+            <img src="assets/fig-hero.png" alt="Meet Fig" class="mx-auto max-h-[520px] md:max-h-[560px] object-contain -rotate-2 drop-shadow-xl" />
+            <!-- character bits -->
+            <div class="absolute top-2 left-2 bg-white/90 border rounded-2xl shadow px-3 py-2 text-xs md:text-sm">
+              Hi, I’m Fig 👋 Let’s solve it together.
+              <div class="absolute -bottom-2 left-6 w-3 h-3 bg-white rotate-45 border-b border-r"></div>
+            </div>
+            <div class="absolute bottom-4 right-4 flex gap-2">
+              <span class="text-[11px] md:text-xs bg-white/90 border rounded-full px-2 py-1 shadow">Friendly</span>
+              <span class="text-[11px] md:text-xs bg-white/90 border rounded-full px-2 py-1 shadow">Clear</span>
+              <span class="text-[11px] md:text-xs bg-white/90 border rounded-full px-2 py-1 shadow">Calm</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Audience Tabs: Parent / Child -->
+<section class="max-w-6xl mx-auto px-4 -mt-6 md:-mt-10">
+  <div class="rounded-3xl bg-white border shadow-sm p-2 flex items-center gap-2 w-full md:w-[540px] mx-auto">
+    <button id="tabParent" class="flex-1 h-11 rounded-2xl bg-slate-100 text-slate-700 font-medium">I'm a Parent</button>
+    <button id="tabChild" class="flex-1 h-11 rounded-2xl text-slate-700 font-medium">I'm a Child</button>
+  </div>
+  <div class="mt-4 grid md:grid-cols-2 gap-4 max-w-6xl mx-auto">
+    <!-- Parent Panel -->
+    <div id="panelParent" class="rounded-3xl border bg-white p-6 shadow-sm">
+      <h3 class="text-xl font-bold">Parent Help</h3>
+      <p class="text-slate-600 mt-1">Resources and tips to support your child with homework.</p>
+      <div class="mt-4 flex gap-3">
+        <a href="#features" class="px-5 py-3 rounded-xl border">See how HomeHero works</a>
+        
+    <a href="reading.html" class="btn-tab">Reading</a>
+    <a href="writing.html" class="btn-tab">Writing</a>
+    <a href="glossary.html" class="btn-tab">Glossary</a>
+
+    <a href="maths.html" class="px-5 py-3 rounded-xl bg-indigo-600 text-white">Explore Maths Library</a>
+      </div>
+    </div>
+    <!-- Child Panel -->
+    <div id="panelChild" class="rounded-3xl border bg-white p-6 shadow-sm hidden">
+      <h3 class="text-xl font-bold">Homework Help</h3>
+      <p class="text-slate-600 mt-1">Get help with your schoolwork, one step at a time.</p>
+      <div class="mt-4 flex gap-3">
+        
+    <a href="reading.html" class="btn-tab">Reading</a>
+    <a href="writing.html" class="btn-tab">Writing</a>
+    <a href="glossary.html" class="btn-tab">Glossary</a>
+
+    <a href="maths.html" class="px-5 py-3 rounded-xl bg-indigo-600 text-white">Let's go to Maths</a>
+        <a href="#faq" class="px-5 py-3 rounded-xl border">Common questions</a>
+      </div>
+    </div>
+  </div>
+</section>
+<script>
+  // Simple tab switcher preserving the existing hero
+  const tabP = document.getElementById('tabParent');
+  const tabC = document.getElementById('tabChild');
+  const panP = document.getElementById('panelParent');
+  const panC = document.getElementById('panelChild');
+  function setTab(which){
+    const isP = which === 'parent';
+    panP.classList.toggle('hidden', !isP);
+    panC.classList.toggle('hidden', isP);
+    tabP.classList.toggle('bg-slate-100', isP);
+    tabC.classList.toggle('bg-slate-100', !isP);
+  }
+  tabP?.addEventListener('click', ()=>setTab('parent'));
+  tabC?.addEventListener('click', ()=>setTab('child'));
+</script>
+
+  <!-- Features -->
+
+
+  
+
+<section id="features" class="max-w-6xl mx-auto px-4 py-14">
+  <div class="text-center max-w-3xl mx-auto mb-10">
+    <p class="uppercase tracking-widest text-xs text-slate-500">Why HomeHero</p>
+    <h2 class="text-4xl font-bold mt-2">Clarity for kids. Confidence for parents.</h2>
+    <p class="text-slate-600 mt-3">Built for busy home life. Aligned with primary classrooms.</p>
+  </div>
+  <div class="grid md:grid-cols-3 gap-6">
+    <div class="rounded-2xl border p-6 shadow-sm"><h3 class="font-semibold mb-2">Step-by-step guidance</h3><p class="text-sm text-slate-600">Worked examples and visuals for every objective.</p></div>
+    <div class="rounded-2xl border p-6 shadow-sm"><h3 class="font-semibold mb-2">Parent-first tips</h3><p class="text-sm text-slate-600">Plain English tips that match what teachers use.</p></div>
+    <div class="rounded-2xl border p-6 shadow-sm"><h3 class="font-semibold mb-2">Enrichment built in</h3><p class="text-sm text-slate-600">Real-life ideas that make learning stick.</p></div>
+    <div class="rounded-2xl border p-6 shadow-sm"><h3 class="font-semibold mb-2">Safe & private</h3><p class="text-sm text-slate-600">Clear controls and sensible defaults.</p></div>
+    <div class="rounded-2xl border p-6 shadow-sm"><h3 class="font-semibold mb-2">Fast answers</h3><p class="text-sm text-slate-600">Get unstuck in minutes without the tears.</p></div>
+    <div class="rounded-2xl border p-6 shadow-sm"><h3 class="font-semibold mb-2">Primary focus</h3><p class="text-sm text-slate-600">Reception to Year 6, national‑curriculum aligned.</p></div>
+  </div>
+</section>
+
+
+
+  <!-- How it works -->
+  <section id="how" class="max-w-6xl mx-auto px-4 py-14">
+    <div class="text-center max-w-3xl mx-auto mb-10">
+      <p class="uppercase tracking-widest text-xs text-slate-500">How it works</p>
+      <h2 class="text-3xl md:text-4xl font-bold mt-2">Three simple steps</h2>
+      <p class="text-slate-600 mt-3">From question to calm in under five minutes.</p>
+    </div>
+    <div class="grid md:grid-cols-3 gap-6">
+      <div class="rounded-2xl border p-5 shadow-sm"><h3 class="font-semibold text-lg mb-2">1. Ask Fig your question</h3><p class="text-sm text-slate-600">Snap a photo or type the homework problem. Fig recognises the topic and level.</p></div>
+      <div class="rounded-2xl border p-5 shadow-sm"><h3 class="font-semibold text-lg mb-2">2. See the steps and tips</h3><p class="text-sm text-slate-600">Get a clear, age‑appropriate walkthrough plus quick tips for adults.</p></div>
+      <div class="rounded-2xl border p-5 shadow-sm"><h3 class="font-semibold text-lg mb-2">3. Save, share, and enrich</h3><p class="text-sm text-slate-600">Keep a copy, share with your child, and explore linked activities or offers.</p></div>
+    </div>
+  </section>
+
+  <!-- Waitlist -->
+  <section id="waitlist" class="relative">
+    <div class="absolute inset-0 -z-10 bg-gradient-to-br from-indigo-50 via-white to-violet-50"></div>
+    <div class="max-w-3xl mx-auto px-4 py-16 text-center">
+      <div class="text-center max-w-3xl mx-auto mb-10">
+        <p class="uppercase tracking-widest text-xs text-slate-500">Early access</p>
+        <h2 class="text-3xl md:text-4xl font-bold mt-2">Join the HomeHero waitlist</h2>
+        <p class="text-slate-600 mt-3">Be the first to try the app and help shape the roadmap.</p>
+      </div>
+      <!-- Replace the form below with your MailerLite EMBED snippet when ready -->
+      <form id="waitlist-form" class="flex flex-col md:flex-row gap-3 items-stretch md:items-center justify-center" action="#" method="post">
+        <input id="email" type="email" required placeholder="you@example.com" class="h-11 md:w-80 px-3 rounded-xl border">
+        <button class="h-11 px-5 rounded-xl bg-indigo-600 text-white" type="submit">Notify me</button>
+      </form>
+      <p class="text-xs text-slate-500 mt-3">No spam. Unsubscribe any time.</p>
+      <p id="thanks" class="hidden text-sm text-emerald-700 mt-3">Thanks! This is a preview—connect your MailerLite embed to collect emails.</p>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="max-w-4xl mx-auto px-4 py-14">
+    <div class="text-center max-w-3xl mx-auto mb-10">
+      <p class="uppercase tracking-widest text-xs text-slate-500">FAQ</p>
+      <h2 class="text-3xl md:text-4xl font-bold mt-2">Good to know</h2>
+    </div>
+    <div class="grid gap-4">
+      <details class="rounded-2xl border p-5 shadow-sm">
+        <summary class="font-semibold cursor-pointer">Is HomeHero for parents or schools?</summary>
+        <p class="text-sm text-slate-600 mt-2">Both. Parents can subscribe directly, and schools can provide access for families.</p>
+      </details>
+      <details class="rounded-2xl border p-5 shadow-sm">
+        <summary class="font-semibold cursor-pointer">What ages is it best for?</summary>
+        <p class="text-sm text-slate-600 mt-2">Initially optimised for primary-aged children, with plans to expand.</p>
+      </details>
+      <details class="rounded-2xl border p-5 shadow-sm">
+        <summary class="font-semibold cursor-pointer">How is my data used?</summary>
+        <p class="text-sm text-slate-600 mt-2">We keep things simple and transparent. You control what is stored and can delete anytime.</p>
+      </details>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="border-t">
+    <div class="max-w-6xl mx-auto px-4 py-10 flex flex-col md:flex-row gap-4 md:items-center md:justify-between">
+      <div class="text-sm text-slate-600">© <span id="year"></span> HomeHero. All rights reserved.</div>
+      <div class="flex gap-4 text-sm text-slate-600">
+        <a href="#" aria-disabled="true">Privacy</a>
+        <a href="#" aria-disabled="true">Terms</a>
+        <a href="mailto:hello@example.com">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+    document.getElementById('waitlist-form').addEventListener('submit', function(e){
+      e.preventDefault();
+      document.getElementById('thanks').classList.remove('hidden');
+    });
+  </script>
+
+<!-- AI Fig Chat (placeholder front-end) -->
+<button id="figChatBtn" aria-label="Chat with Fig" class="fixed bottom-5 right-5 h-14 w-14 rounded-full shadow-lg border bg-white overflow-hidden">
+  <img src="assets/fig-dachshund.png" alt="Fig" class="h-full w-full object-cover">
+</button>
+<div id="figChatModal" class="hidden fixed inset-0 z-50 bg-black/30">
+  <div class="absolute bottom-20 right-5 w-[min(380px,92vw)] rounded-2xl bg-white shadow-xl border overflow-hidden">
+    <div class="flex items-center gap-2 p-3 border-b">
+      <img src="assets/fig-dachshund.png" class="h-8 w-8 rounded-full border" alt="Fig">
+      <div class="text-sm">
+        <div class="font-semibold">Ask Fig</div>
+        <div class="text-slate-500">Friendly homework help</div>
+      </div>
+      <button id="figClose" class="ml-auto text-slate-500 px-2">×</button>
+    </div>
+    <div class="flex items-center justify-between p-2 border-b"><label class="flex items-center gap-2 text-xs text-slate-600"><input type="checkbox" id="parentMode" class="h-4 w-4"> Parent mode</label><span class="text-[11px] text-slate-500">Short steps for kids</span></div>
+      <div id="figChatBody" class="h-64 overflow-y-auto p-3 space-y-2 text-sm">
+      <div class="text-slate-600">Hi! I’m Fig. Ask me a maths question or paste a homework problem. (This preview uses example responses—hook up your AI backend to go live.)</div>
+    </div>
+    <form id="figForm" class="flex gap-2 p-3 border-t">
+      <input id="figInput" required class="flex-1 h-10 rounded-xl border px-3" placeholder="Type your question..."/>
+      <button class="px-4 rounded-xl bg-indigo-600 text-white text-sm">Send</button>
+    </form>
+  </div>
+</div>
+<script>
+  const figBtn = document.getElementById('figChatBtn');
+  const figModal = document.getElementById('figChatModal');
+  const figClose = document.getElementById('figClose');
+  const figForm = document.getElementById('figForm');
+    const parentMode = document.getElementById('parentMode');
+  const figInput = document.getElementById('figInput');
+  const figBody = document.getElementById('figChatBody');
+
+  function openFig(){ figModal.classList.remove('hidden'); figInput.focus(); }
+  function closeFig(){ figModal.classList.add('hidden'); }
+  figBtn?.addEventListener('click', openFig);
+  figClose?.addEventListener('click', closeFig);
+  figModal?.addEventListener('click', (e) => { if (e.target === figModal) closeFig(); });
+
+  figForm?.addEventListener('submit', async (e) => {
+    e.preventDefault();
+    const msg = figInput.value.trim(); if (!msg) return;
+    figInput.value = '';
+    const userBubble = document.createElement('div');
+    userBubble.className = 'ml-auto max-w-[80%] bg-indigo-50 border border-indigo-100 rounded-xl p-2';
+    userBubble.textContent = msg;
+    figBody.appendChild(userBubble);
+    figBody.scrollTop = figBody.scrollHeight;
+
+    // Placeholder: emulate AI response
+    const reply = document.createElement('div');
+    reply.className = 'max-w-[85%] bg-white border rounded-xl p-2';
+    reply.innerHTML = '<div class="font-semibold mb-1">Fig</div>' +
+      '<div class="text-slate-700">Thanks! In the live version I’ll break this into steps, show a quick diagram, and offer a check. For now, try this: underline key numbers, decide the operation, and estimate to check your final answer.</div>';
+    setTimeout(() => { figBody.appendChild(reply); figBody.scrollTop = figBody.scrollHeight; }, 400);
+  });
+</script>
+
+</body>
+</html>
